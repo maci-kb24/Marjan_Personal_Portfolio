@@ -82,8 +82,8 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
-    title: 'Exploring the Intersection of Design, AI, and Design Engineering',
-    description: 'How AI is changing the way we design',
+    title: 'WordPress Website for Nicholas James Lawyers',
+    description: 'I built a professional, content-rich WordPress website for Nicholas James Lawyers, a trusted law firm serving the Essendon, Sunbury, and Moonee Ponds communities in Australia',
     link: '/blog/exploring-the-intersection-of-design-ai-and-design-engineering',
     uid: 'blog-1',
   },
