@@ -165,12 +165,12 @@ export default function Personal() {
                 >
                   {project.label}
                 </MagneticSocialLink>
-                <MagneticSocialLink
+                {/* <MagneticSocialLink
                   link={project.github_link}
                   key={project.github_label}
                 >
                   {project.github_label}
-                </MagneticSocialLink>
+                </MagneticSocialLink> */}
                 
               </div>
               <div>

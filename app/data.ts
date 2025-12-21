@@ -1,11 +1,13 @@
 import njlawyers from '../public/njlawyers.png'
 import skylog from '../public/sky_log.png'
+import movabeer from '../public/mova-beer.png'
+import widersa from '../public/wider-sa.png'
 type Project = {
   label: string
   description: string
   link: string
-  github_label: string
-  github_link: string
+  // github_label: string
+  // github_link: string
   image: string
   id: string
 }
@@ -35,48 +37,76 @@ export const PROJECTS: Project[] = [
   {
     label: 'Njlawyers',
     description:
-      'Wordpress CMS, custom theme and plugins, custom post types, and custom fields.',
+      'Nicholas James Lawyers, a trusted law firm serving the Essendon, Sunbury, and Moonee Ponds communities in Australia',
     link: 'https://njlawyers.com.au/',
-    github_label: 'Github',
-    github_link: 'https://github.com/ibelick/njlawyers',
+    // github_label: 'Github',
+    // github_link: 'https://github.com/ibelick/njlawyers',
     image: njlawyers.src,
     id: 'project1',
   },
   {
     label: 'Sky Log',
-    description: 'Wordpress CMS, custom development',
+    description: 'Sky-Log: Complete Logistics Solutions for Your Business ',
     link: 'https://new.marketingtodo.es/',
     image: skylog.src,
-    github_label: 'Github',
-    github_link: 'https://github.com/ibelick/motion-primitives',
+    // github_label: 'Github',
+    // github_link: 'https://github.com/ibelick/motion-primitives',
     id: 'project2',
+  },
+  {
+    label: 'Mova Beer',
+    description:
+      'Brewing website with custom design, e-commerce functionality, and responsive layout.',
+    link: 'https://njlawyers.com.au/',
+    // github_label: 'Github',
+    // github_link: 'https://github.com/ibelick/njlawyers',
+    image: movabeer.src,
+    id: 'project3',
+  },
+  {
+    label: 'Wider-Sa',
+    description:
+      'Interior design and custom furniture manufacturing.',
+    link: 'https://wider-sa.ch/en/',
+    // github_label: 'Github',
+    // github_link: 'https://github.com/ibelick/njlawyers',
+    image: widersa.src,
+    id: 'project4',
   },
 ]
 
 export const WORK_EXPERIENCE: WorkExperience[] = [
   {
-    company: 'Reglazed Studio',
-    title: 'CEO',
-    start: '2024',
-    end: 'Present',
-    link: 'https://ibelick.com',
+    company: 'Flytrippers',
+    title: 'Front End Developer',
+    start: '2022',
+    end: '2025',
+    link: 'https://flytrippers.com',
     id: 'work1',
   },
   {
-    company: 'Freelance',
-    title: 'Design Engineer',
-    start: '2022',
-    end: '2024',
-    link: 'https://ibelick.com',
+    company: 'CRMT Digital',
+    title: 'Digital Marketing Production Specialist',
+    start: '2021',
+    end: '2022',
+    link: 'https://www.crmtdigital.com/',
     id: 'work2',
   },
   {
     company: 'Freelance',
     title: 'Front-end Developer',
-    start: '2017',
+    start: '2018',
     end: 'Present',
-    link: 'https://ibelick.com',
+    link: 'https://marjanstojanovski.com',
     id: 'work3',
+  },
+  {
+    company: 'Tabellarius',
+    title: 'Web Developer Intern',
+    start: '2017',
+    end: '2018',
+    link: 'https://tabellarius.org',
+    id: 'work4',
   },
 ]
 
