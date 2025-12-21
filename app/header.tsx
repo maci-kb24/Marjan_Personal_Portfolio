@@ -7,13 +7,14 @@ import { useEffect, useState } from 'react'
 export function Clock() {
   const [hours, setHours] = useState(new Date().getHours());
   const [minutes, setMinutes] = useState(new Date().getMinutes());
-  const [seconds, setSeconds] = useState(new Date().getSeconds());
+  const [period, setPeriod] = useState(new Date().getHours() < 12 ? 'AM' : 'PM');
 
   useEffect(() => {
     const interval = setInterval(() => {
-      setHours(new Date().getHours());
-      setMinutes(new Date().getMinutes());
-      setSeconds(new Date().getSeconds());
+      const now = new Date();
+      setHours(now.getHours());
+      setMinutes(now.getMinutes());
+      setPeriod(now.getHours() < 12 ? 'AM' : 'PM');
     }, 1000);
     return () => clearInterval(interval);
   }, []);
@@ -23,12 +24,9 @@ export function Clock() {
       <SlidingNumber value={hours} padStart={true} />
       <span className='text-zinc-500'>:</span>
       <SlidingNumber value={minutes} padStart={true} />
-      <span className='text-zinc-500'>:</span>
-      <SlidingNumber value={seconds} padStart={true} />
-      <span className='text-zinc-500'>|</span>
-      <span className='text-zinc-500'>UTC+1</span>
-      <span className='text-zinc-500'>|</span>
-      <span className='text-zinc-500'>CET</span>
+      <span className='text-zinc-500'>{period}</span>
+      {/* <span className='text-zinc-500'>|</span> */}
+      {/* <span className='text-zinc-500'>UTC+1</span> */}
     </div>
   );
 }
