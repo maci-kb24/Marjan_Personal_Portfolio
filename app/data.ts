@@ -2,6 +2,10 @@ import njlawyers from '../public/njlawyers.png'
 import skylog from '../public/sky_log.png'
 import movabeer from '../public/mova-beer.png'
 import widersa from '../public/wider-sa.png'
+import louxibiza from '../public/loux_ibiza.png'
+import hunterhealthcare from '../public/hunter_healthcare.png'
+import domesiconcepthouse from '../public/domesi_concept.png'
+import elecbrakes from '../public/elecbreaks.png'
 type Project = {
   label: string
   description: string
@@ -73,6 +77,46 @@ export const PROJECTS: Project[] = [
     image: widersa.src,
     id: 'project4',
   },
+  {
+    label: 'Loux Ibiza',
+    description:
+      ' Luxury Villas & Concierge in Ibiza.',
+    link: 'https://www.louxibiza.com/',
+    // github_label: 'Github',
+    // github_link: 'https://github.com/ibelick/njlawyers',
+    image: louxibiza.src,
+    id: 'project5',
+  },
+  {
+    label: 'Hunter Healthcare',
+    description:
+      'Recruitment agency specializing in healthcare professionals.',
+    link: 'https://hunter-healthcare.com/',
+    // github_label: 'Github',
+    // github_link: 'https://github.com/ibelick/njlawyers',
+    image: hunterhealthcare.src,
+    id: 'project6',
+  },
+  {
+    label: 'Domesi Concept House',
+    description:
+      'Modern architectural design for residential and commercial spaces.',
+    link: 'https://www.domesiconcepthouse.cz/en/',
+    // github_label: 'Github',
+    // github_link: 'https://github.com/ibelick/njlawyers',
+    image: domesiconcepthouse.src,
+    id: 'project7',
+  },
+  {
+    label: 'ElecBreaks',
+    description:
+      'Platform for electric brakes controllers in Australia.',
+    link: 'https://www.elecbrakes.com/',
+    // github_label: 'Github',
+    // github_link: 'https://github.com/ibelick/njlawyers',
+    image: elecbrakes.src,
+    id: 'project8',
+  }
 ]
 
 export const WORK_EXPERIENCE: WorkExperience[] = [
@@ -114,7 +158,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     title: 'WordPress Website for Nicholas James Lawyers',
     description: 'I built a professional, content-rich WordPress website for Nicholas James Lawyers, a trusted law firm serving the Essendon, Sunbury, and Moonee Ponds communities in Australia',
-    link: '/blog/exploring-the-intersection-of-design-ai-and-design-engineering',
+    link: '/blog/wordpress-website-for-nicholas-james-lawyers',
     uid: 'blog-1',
   },
   {
