@@ -5,7 +5,7 @@ import widersa from '../public/wider-sa.png'
 import louxibiza from '../public/loux_ibiza.png'
 import hunterhealthcare from '../public/hunter_healthcare.png'
 import domesiconcepthouse from '../public/domesi_concept.png'
-import elecbrakes from '../public/elecbreaks.png'
+import elecbrakes from '../public/elecbrakes.png'
 type Project = {
   label: string
   description: string
@@ -108,7 +108,7 @@ export const PROJECTS: Project[] = [
     id: 'project7',
   },
   {
-    label: 'ElecBreaks',
+    label: 'ElecBrakes',
     description:
       'Platform for electric brakes controllers in Australia.',
     link: 'https://www.elecbrakes.com/',
